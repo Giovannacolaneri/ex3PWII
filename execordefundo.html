@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Exemplo de script com objetos de formulário</title>
+    <style>
+      .centralizado {
+        text-align: center;
+        margin-top: 30px;
+      }
+    </style>
+    <script>
+      function executando() {
+        alert("Após realizar os testes feche a janela para voltar")
+      }
+    </script>
+  </head>
+  <body onload="executando()">
+    <form name="form1">
+      <div class="centralizado">
+        <h3>Clique em um dos botões para alterar a cor de sua página</h3>
+        <p>Azul<input type="radio" name="btazul" value="Azul" onclick="document.body.style.backgroundColor='blue'">&nbsp;&nbsp;&nbsp;&nbsp;</p>
+        <p>Vermelho<input type="radio" name="btvermelho" value="Vermelho" onclick="document.body.style.backgroundColor='red'">&nbsp;&nbsp;&nbsp;&nbsp;</p>
+        <p>Verde<input type="radio" name="btverde" value="Verde" onclick="document.body.style.backgroundColor='green'">&nbsp;&nbsp;&nbsp;&nbsp;</p>
+        <p>Amarelo<input type="radio" name="btamarelo" value="Amarelo" onclick="document.body.style.backgroundColor='yellow'">&nbsp;&nbsp;&nbsp;&nbsp;</p>
+        <p>Ouro<input type="radio" name="btouro" value="Ouro" onclick="document.body.style.backgroundColor='gold'">&nbsp;&nbsp;&nbsp;&nbsp;</p>
+        <p>Verde claro<input type="radio" name="btclaro" value="Claro" onclick="document.body.style.backgroundColor='lime'"></p>
+      </div>
+    </form>
